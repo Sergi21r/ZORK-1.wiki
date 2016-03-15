@@ -20,19 +20,15 @@ someone try to kill you.
 
 ## Game Map
 
-The game map, as before as announced, is a madhouse. This madhouse has to floor
-plants with 6 cells for the people with mental problems, 3 bathrooms (2 at the first plant
-and the other at the second), 2 offices for you and the other doctor, 1 dining room, 1
-nursing at every plant and 1 room of showers. There is also a hidden dungeon under 1
-of the cells at the first plant.
-
+The game map, as before as announced, is a madhouse. This madhouse has 1 floor
+plant with 3 cells for the people with mental problems, 1 bathroom, 1 office that you were when the game has begun, 1 nursing and a hidden room next to one of the rooms for escape.
 
 ## Items & NPC’s (and can be allies)
 
 All items that you can use in the game are spread in the map. These items are a knife,
 some keys for some doors, an axe, a master key (can open all doors and trap doors), a
 lighter, a lantern and some medicines.
-NPC’s are spread in the rooms of the map and an enemy could be sometime ally. The
+NPC’s are spread in the rooms of the map and an ally could be sometime enemy. The
 NPC’s of the game basically are all the mental deficient of the asylum locked in their
 cells and one that long time ago escapes from his cell to the dungeon and lives here,
 this one is the “final boss” of the game.
@@ -40,13 +36,12 @@ this one is the “final boss” of the game.
 
 ## Special feature
 
-The special feature of the game is the dungeon that is the only way to escape and has
+The special feature of the game is the hidden room that is the only way to escape and has
 a difficult access and inside there you can get lost easily and fall into some traps that
 are in the map.
 
 
 ## Win/Lose conditions
 
-To win this ZORK, basically you have to find the dungeon, go inside, find the room that
-lives the mental deficient that lives there, kill him with one or some items and then get
+To win this ZORK, basically you have to find the hidden room, go inside, find the mental deficient that lives there, kill him with one or some items and then get
 the master key to open the door of the dungeon that connects with the outside.
